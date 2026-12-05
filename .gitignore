@@ -1,0 +1,14 @@
+.venv/\n__pycache__/\n.pytest_cache/\n.env\n*.py[cod]\nreports/*\n!reports/.gitkeep\n.DS_Store\n.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+reports/*
+!reports/.gitkeep
+
+/.env
+
+/.env

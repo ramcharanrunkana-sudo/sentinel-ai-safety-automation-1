@@ -1,0 +1,1 @@
+"""Sentinel safety automation package."""
